@@ -7,8 +7,6 @@ Turns a phone photo of a page or an ID card taken at an angle into a flat, recti
 CamScanner problem, solved with classical computer vision only.
 
 
-**Author:** Loay Abdelgayed — ID 220469
-
 ![pipeline](docs/pipeline.jpg)
 
 *Left: the angled phone photo. Middle: the detected page quad. Right: the rectified, thresholded scan.*
@@ -29,7 +27,7 @@ CamScanner problem, solved with classical computer vision only.
 ## How to run
 
 ```bash
-git clone <repo-url> && cd p01-doc-scanner
+git clone https://github.com/loayabdelgayed/p01-doc-scanner.git && cd p01-doc-scanner
 pip install -r requirements.txt
 python scanner.py demo/photo_angled.jpg --out scan.png --draw detection.png
 python scanner.py data/real/mark_sheet.jpg --out real_scan.png --draw real_detection.png
