@@ -1,0 +1,22 @@
+# datasets and large media stay out of the repo
+datasets/
+*.mp4
+*.avi
+*.mov
+
+# python
+__pycache__/
+*.py[cod]
+.ipynb_checkpoints/
+.venv/
+venv/
+*.egg-info/
+
+# editors / OS
+.vscode/
+.idea/
+.DS_Store
+
+# outputs
+panorama_out/
+*.tmp
